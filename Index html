@@ -1,0 +1,256 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orlando Luxury Apartments</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#222;
+}
+
+.hero{
+height:70vh;
+background:url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1500&q=80") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+padding:40px;
+border-radius:15px;
+}
+
+.overlay h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.overlay p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+background:#0d6efd;
+padding:15px 35px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+.section{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+font-weight:600;
+}
+
+.form{
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+margin-top:50px;
+}
+
+input,select{
+width:100%;
+padding:14px;
+margin:12px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+width:100%;
+padding:16px;
+background:#0d6efd;
+color:white;
+border:none;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<div class="overlay">
+
+<h1>Find Your Dream Apartment</h1>
+
+<p>Luxury Apartments in Orlando Starting From $1,250/Month</p>
+
+<a href="#apply" class="btn">Apply Now</a>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Featured Apartments</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="IMAGE1.jpg">
+
+<h3>Downtown Orlando</h3>
+
+<p>2 Bed • 2 Bath • Pool • Gym • Parking</p>
+
+</div>
+
+<div class="card">
+
+<img src="IMAGE2.jpg">
+
+<h3>Lake Nona</h3>
+
+<p>Luxury Community • Pet Friendly</p>
+
+</div>
+
+<div class="card">
+
+<img src="IMAGE3.jpg">
+
+<h3>Kissimmee</h3>
+
+<p>Affordable Family Apartments</p>
+
+</div>
+
+</div>
+
+<div class="features">
+
+<div class="feature">✔ Fast Approval</div>
+
+<div class="feature">✔ Pet Friendly</div>
+
+<div class="feature">✔ Swimming Pool</div>
+
+<div class="feature">✔ Fitness Center</div>
+
+<div class="feature">✔ Parking Included</div>
+
+<div class="feature">✔ Online Application</div>
+
+</div>
+
+<div class="form" id="apply">
+
+<h2>Request Information</h2>
+
+<form action="YOUR_FORM_URL" method="POST">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+
+<option>1 Bedroom</option>
+
+<option>2 Bedrooms</option>
+
+<option>3 Bedrooms</option>
+
+</select>
+
+<button>Submit Application</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Orlando Rental Listings | Equal Housing Opportunity
+
+</footer>
+
+</body>
+
+</html>
+```
